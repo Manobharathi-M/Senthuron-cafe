@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Senthuron Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Welcome to Senthuron Café</h1>
+    <p>Fresh Brews, Tasty Bites & Chill Vibes!!</p>
+    <button onclick="orderNow()">Order Now</button>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="menu">
+    <h2>Menu Items</h2>
+
+    <div class="menu-container">
+
+      <div class="card">
+        <img src="images\Cold-Coffee.jpg" alt="Cold Coffee">
+        <h3>Cold Coffee</h3>
+        <p class="price">₹120</p>
+        <button class="order-btn">Order</button>
+      </div>
+
+      <div class="card">
+        <img src="images\burger.png" alt="Veg Burger">
+        <h3>Veg Burger</h3>
+        <p class="price">₹150</p>
+        <button class="order-btn">Order</button>
+      </div>
+
+      <div class="card">
+        <img src="images\cake.jpg"alt="Chocolate Cake">
+        <h3>Chocolate Cake</h3>
+        <p class="price">₹200</p>
+        <button class="order-btn">Order</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h2>Contact Us</h2>
+
+    <div class="info">
+      <p><strong>Address:</strong> 12th Street, Senthuron Nagar, India</p>
+      <p><strong>Working Hours:</strong> 9:00 AM – 10:00 PM</p>
+    </div>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
